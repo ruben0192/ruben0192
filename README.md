@@ -12,9 +12,9 @@
 
 ## hey there 👋
 
-Olá! Sou programador, crio sites e aplicativos, e sou estudante de Análise e Desenvolvimento de Sistemas (ADS), de Riachuelo/SE. Tenho experiência prática em suporte e infraestrutura de TI e interesse em desenvolvimento web e backend.
+Olá! Sou programador, crio sites e aplicativos, e sou estudante de Análise e Desenvolvimento de Sistemas (ADS), de Riachuelo/SE. Interesse em desenvolvimento web e backend.
 
-Com esse perfil, tenho como objetivo, além de compartilhar meus projetos, registrar minha evolução e aplicar a melhoria contínua na minha trajetória. Também sou fotógrafo do JR Photos.
+Tenho experiência prática em TI como estagiário na Prefeitura de Riachuelo/SE e já publiquei projetos reais no ar. **Busco uma oportunidade de estágio ou vaga de desenvolvedor júnior** para aplicar o que estudo, aprender com uma equipe e entregar soluções de verdade. Também sou fotógrafo do JR Photos.
 
 ## 🛠️ Language and tools
 
