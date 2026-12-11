@@ -41,8 +41,8 @@ Tenho experiência prática em TI como estagiário na Prefeitura de Riachuelo/SE
 
 <div align="center">
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=ruben0192&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=ruben0192&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br)
+![Contribuições no GitHub](https://streak-stats.demolab.com?user=ruben0192&theme=tokyonight&hide_border=true&locale=pt_BR)
+![Resumo do perfil](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ruben0192&theme=tokyonight)
 
 </div>
 
