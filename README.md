@@ -1,4 +1,4 @@
-# Olá, eu sou o Ruby 👋
+# Olá, eu sou Rubenilson dos Santos Júnior 👋
 
 Sou programador, crio sites e aplicativos, e sou estudante de Análise e Desenvolvimento de Sistemas (ADS), de Riachuelo/SE.
 
