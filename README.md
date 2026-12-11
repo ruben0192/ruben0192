@@ -33,7 +33,7 @@ Com esse perfil, tenho como objetivo, além de compartilhar meus projetos, regis
 
 ## 🚀 Projetos em destaque
 
-- [Portfólio pessoal](https://github.com/ruben0192/portfolio-rubenilsom): minha apresentação profissional e projetos.
+- [Portfólio pessoal](https://ruben0192.github.io/portfolio-rubenilson/): minha apresentação profissional e projetos ([código](https://github.com/ruben0192/portfolio-rubenilson)).
 - [Conhecimento +50](https://github.com/ruben0192/conhecimento-mais-50): plataforma de troca de conhecimentos e conexões para pessoas com 50 anos ou mais.
 - [serve-js](https://github.com/ruben0192/serve-js): API REST de demonstração com Node.js e Express.
 
