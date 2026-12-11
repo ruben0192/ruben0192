@@ -1,22 +1,40 @@
-# Olá, eu sou Rubenilson dos Santos Júnior 👋
+<div align="center">
 
-Sou programador, crio sites e aplicativos, e sou estudante de Análise e Desenvolvimento de Sistemas (ADS), de Riachuelo/SE.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rubenilson-dos-santos-junior-2821a429a/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jr.fotografo._/)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rubenilsonjunior63@gmail.com)
 
-Tenho experiência prática em suporte e infraestrutura de TI, interesse em desenvolvimento web e backend, e estou construindo projetos para transformar meus estudos em soluções reais. Também sou fotógrafo do JR Photos.
+# 💻 Rubenilson dos Santos Júnior
 
-## Tecnologias
+### Análise e Desenvolvimento de Sistemas
 
-- **Em estudo:** Python, Node.js, JavaScript, HTML e CSS
-- **Experiência em TI:** suporte técnico, manutenção de computadores, Windows, redes e instalação de softwares
+</div>
 
-## Projetos em destaque
+## hey there 👋
+
+Olá! Sou programador, crio sites e aplicativos, e sou estudante de Análise e Desenvolvimento de Sistemas (ADS), de Riachuelo/SE. Tenho experiência prática em suporte e infraestrutura de TI e interesse em desenvolvimento web e backend.
+
+Com esse perfil, tenho como objetivo, além de compartilhar meus projetos, registrar minha evolução e aplicar a melhoria contínua na minha trajetória. Também sou fotógrafo do JR Photos.
+
+## 🛠️ Language and tools
+
+<div align="center">
+
+![Python](https://skillicons.dev/icons?i=python)
+![HTML](https://skillicons.dev/icons?i=html)
+![CSS](https://skillicons.dev/icons?i=css)
+![JavaScript](https://skillicons.dev/icons?i=js)
+![Node.js](https://skillicons.dev/icons?i=nodejs)
+![Express](https://skillicons.dev/icons?i=express)
+![Git](https://skillicons.dev/icons?i=git)
+![VS Code](https://skillicons.dev/icons?i=vscode)
+
+</div>
+
+## 🚀 Projetos em destaque
 
 - [Portfólio pessoal](https://github.com/ruben0192/portfolio-rubenilsom): minha apresentação profissional e projetos.
 - [Conhecimento +50](https://github.com/ruben0192/conhecimento-mais-50): plataforma de troca de conhecimentos e conexões para pessoas com 50 anos ou mais.
 - [serve-js](https://github.com/ruben0192/serve-js): API REST de demonstração com Node.js e Express.
 
-## Contato
-
-- [LinkedIn](https://www.linkedin.com/in/rubenilson-dos-santos-junior-2821a429a/)
-- [E-mail](mailto:rubenilsonjunior63@gmail.com)
-- [Instagram — JR Photos](https://www.instagram.com/jr.fotografo._/)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=120&section=footer" />
