@@ -37,4 +37,13 @@ Com esse perfil, tenho como objetivo, além de compartilhar meus projetos, regis
 - [Conhecimento +50](https://github.com/ruben0192/conhecimento-mais-50): plataforma de troca de conhecimentos e conexões para pessoas com 50 anos ou mais.
 - [serve-js](https://github.com/ruben0192/serve-js): API REST de demonstração com Node.js e Express.
 
+## 📊 Estatísticas
+
+<div align="center">
+
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=ruben0192&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=ruben0192&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br)
+
+</div>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=120&section=footer" />
